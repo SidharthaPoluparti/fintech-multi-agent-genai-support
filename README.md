@@ -136,9 +136,9 @@ fintech_support_ai/
 
 ---
 
-## 🧠 Interview Talking Point
 
-> “I built a multi-agent GenAI system for fintech customer support where LLMs are restricted to reasoning and language, while policy enforcement, validation, and orchestration remain deterministic.”
+
+>Overall I built a multi-agent GenAI system for fintech customer support where LLMs are restricted to reasoning and language, while policy enforcement, validation, and orchestration remain deterministic.
 
 ---
 
